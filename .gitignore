@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+node-red/.npm/
+node-red/.config.*
+node-red/lib/
+node-red/flows_cred.json
+*.log
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Test and build output
+.coverage
+htmlcov/
+build/
+dist/
+

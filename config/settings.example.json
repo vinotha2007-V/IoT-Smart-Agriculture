@@ -1,0 +1,43 @@
+{
+  "mqtt": {
+    "host": "localhost",
+    "port": 1883,
+    "client_id": "smart-agriculture-simulator",
+    "topic_prefix": "agriculture/smart-farm"
+  },
+  "sensor": {
+    "update_interval_seconds": 5,
+    "seed": 42,
+    "soil_moisture": {
+      "initial": 48,
+      "minimum": 20,
+      "maximum": 80,
+      "change_limit": 2.5
+    },
+    "temperature": {
+      "initial": 27,
+      "minimum": 15,
+      "maximum": 40,
+      "change_limit": 0.8
+    },
+    "humidity": {
+      "initial": 62,
+      "minimum": 30,
+      "maximum": 95,
+      "change_limit": 1.5
+    },
+    "light": {
+      "initial": 650,
+      "minimum": 0,
+      "maximum": 1200,
+      "change_limit": 80
+    }
+  },
+  "irrigation": {
+    "start_threshold_percent": 35,
+    "stop_threshold_percent": 55,
+    "maximum_pump_seconds": 600,
+    "cooldown_seconds": 300
+  }
+}
+

@@ -1,0 +1,40 @@
+{
+  "topic_prefix": "agriculture/smart-farm",
+  "sensors": {
+    "all": {
+      "topic": "agriculture/smart-farm/sensors/all",
+      "payload": {
+        "soil_moisture_percent": "number",
+        "temperature_celsius": "number",
+        "humidity_percent": "number",
+        "light_lux": "number",
+        "timestamp": "ISO-8601 string"
+      }
+    },
+    "individual_topics": [
+      "agriculture/smart-farm/sensors/soil-moisture",
+      "agriculture/smart-farm/sensors/temperature",
+      "agriculture/smart-farm/sensors/humidity",
+      "agriculture/smart-farm/sensors/light"
+    ]
+  },
+  "pump": {
+    "status_topic": "agriculture/smart-farm/pump/status",
+    "control_topic": "agriculture/smart-farm/pump/control",
+    "status_payload": {
+      "pump": "ON | OFF",
+      "mode": "automatic | manual",
+      "reason": "string",
+      "timestamp": "ISO-8601 string"
+    },
+    "control_payloads": [
+      {
+        "mode": "automatic"
+      },
+      {
+        "mode": "manual",
+        "pump": "ON | OFF"
+      }
+    ]
+  }
+}

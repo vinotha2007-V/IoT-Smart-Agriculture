@@ -1,0 +1,15 @@
+{
+  "name": "smart-agriculture-node-red",
+  "private": true,
+  "description": "Node-RED dashboard for the IoT smart agriculture simulation",
+  "dependencies": {
+    "@flowfuse/node-red-dashboard": "^1.0.0",
+    "aedes": "^2.1.0",
+    "node-red": "^4.0.0"
+  },
+  "scripts": {
+    "broker": "node broker-server.js",
+    "start": "node-red --userDir ."
+  }
+}
+
